@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OmarMohipRamadan | Developer</title>
+
+<style>
+/* ===== RESET ===== */
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:#050816;
+color:white;
+overflow-x:hidden;
+}
+
+/* ===== BACKGROUND EFFECT ===== */
+.bg-glow{
+position:fixed;
+width:600px;
+height:600px;
+background:radial-gradient(circle,#38bdf8,transparent 60%);
+top:-200px;
+left:-200px;
+filter:blur(100px);
+animation:move 6s infinite alternate;
+}
+
+@keyframes move{
+from{transform:translate(0,0);}
+to{transform:translate(200px,200px);}
+}
+
+/* ===== HEADER ===== */
+header{
+text-align:center;
+padding:80px 20px;
+position:relative;
+}
+
+header h1{
+font-size:45px;
+color:#38bdf8;
+text-shadow:0 0 20px #38bdf8;
+animation:fade 2s ease-in;
+}
+
+header p{
+opacity:0.7;
+margin-top:10px;
+}
+
+/* ===== TYPE ANIMATION ===== */
+.typing{
+border-right:2px solid #38bdf8;
+white-space:nowrap;
+overflow:hidden;
+width:0;
+animation:typing 4s steps(30,end) forwards, blink 0.8s infinite;
+margin:10px auto;
+}
+
+@keyframes typing{
+from{width:0}
+to{width:260px}
+}
+
+@keyframes blink{
+50%{border-color:transparent}
+}
+
+/* ===== CARDS ===== */
+.container{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+padding:40px;
+gap:20px;
+}
+
+.card{
+background:rgba(255,255,255,0.05);
+backdrop-filter:blur(10px);
+border:1px solid rgba(255,255,255,0.1);
+padding:20px;
+width:280px;
+border-radius:15px;
+transition:0.4s;
+}
+
+.card:hover{
+transform:scale(1.05);
+box-shadow:0 0 25px #38bdf8;
+}
+
+/* ===== BUTTONS ===== */
+.btn{
+display:inline-block;
+margin-top:10px;
+padding:10px 15px;
+border-radius:20px;
+background:#38bdf8;
+color:black;
+text-decoration:none;
+transition:0.3s;
+font-weight:bold;
+}
+
+.btn:hover{
+background:white;
+transform:scale(1.1);
+}
+
+/* ===== FOOTER ===== */
+footer{
+text-align:center;
+padding:30px;
+opacity:0.6;
+}
+
+@keyframes fade{
+from{opacity:0;transform:translateY(-20px);}
+to{opacity:1;transform:translateY(0);}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="bg-glow"></div>
+
+<header>
+    <h1>OmarMohipRamadan</h1>
+    <p class="typing">Future Full-Stack Developer 💻</p>
+    <p>14 Years Old • Programming Lover</p>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <h2>👨‍💻 About Me</h2>
+        <p>I’m a young developer passionate about programming, websites and technology.</p>
+    </div>
+
+    <div class="card">
+        <h2>⚡ Skills</h2>
+        <p>HTML</p>
+        <p>CSS</p>
+        <p>Python</p>
+    </div>
+
+    <div class="card">
+        <h2>🚀 Projects</h2>
+        <p>Coming soon... building amazing things!</p>
+    </div>
+
+    <div class="card">
+        <h2>📞 Contact</h2>
+        <p>Press buttons below 👇</p>
+
+        <a class="btn" href="https://wa.me/qr/6YYLW3AV2FAYJ1" target="_blank">WhatsApp</a>
+        <a class="btn" href="mailto:omarmohip@gmail.com">Email</a>
+        <a class="btn" href="https://www.facebook.com/share/17X26tXy8t/" target="_blank">Facebook</a>
+        <a class="btn" href="https://www.instagram.com/omarmohipramadan/?utm_source=qr&r=nametag" target="_blank">Instagram</a>
+
+    </div>
+
+</div>
+
+<footer>
+    © 2026 OmarMohipRamadan | All Rights Reserved
+</footer>
+
+</body>
+</html>
